@@ -1,0 +1,13 @@
+# Минимальный CI для проверки структуры проекта
+image: alpine:latest
+
+stages:
+  - test
+
+test:
+  stage: test
+  script:
+    - echo "Проверка структуры проекта"
+    - ls -la
+  only:
+    - main
